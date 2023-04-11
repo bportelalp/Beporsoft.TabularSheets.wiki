@@ -1,12 +1,10 @@
 # Default styles for Microsoft Excel
 
-Microsoft Excel claims a default styles inside a *SpreadsheetML* document to render correctly the cell styles.
+Microsoft Excel claims a default styles inside a *SpreadsheetML* document to render correctly the cell styles. `Beporsoft.TabularSheets` handles the initial styles using the class `ExcelStyleDefaults`.
 
-* *Font*: The first section is *Calibri*, 1
+## Default Fills
 
-## Fills
-
-The two first *fill* indexes is reserved to two well known patterns
+The two first *fill* nodes are reserved to two well known patterns
 
 ```
     <fills count="2">
@@ -21,3 +19,17 @@ The two first *fill* indexes is reserved to two well known patterns
 ```
 
 If the `<fills>` element does not contain the described nodes the cell style simply show an unexpected behavior
+---
+
+## Default Fonts
+
+This requirement is not mandatory, but it is included by default by MsExcel.
+
+```
+    <fonts count="1">
+        <font>
+            <sz val="12"/>
+            <name val="Calibri"/>
+        </font>
+    </fonts>
+```
