@@ -29,7 +29,7 @@ If the `<fills>` element does not contain the described nodes the cell style sim
 
 This requirement is not mandatory, but it is included by default by MsExcel.
 
-```
+```xml
     <fonts count="1">
         <font>
             <sz val="12"/>
@@ -42,7 +42,7 @@ This requirement is not mandatory, but it is included by default by MsExcel.
 
 The first `<border>` child node of `<borders>` must be the default one, that is no border. But if it is not explicity declared, the next ones will not be correctly interpreted.
 
-```
+```xml
     <borders count="1">
         <border>
             <left/>
