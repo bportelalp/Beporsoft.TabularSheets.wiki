@@ -8,7 +8,7 @@ The default styles required to a basic `<styleSheet>` node have been defined exp
 
 ## Default Fills
 
-The two first `fill` nodes are reserved to the following
+The two first `<fill>` nodes are reserved to the following
 
 ```
     <fills count="2">
