@@ -10,7 +10,7 @@ The default styles required to a basic `<styleSheet>` node have been defined exp
 
 The two first `<fill>` nodes are reserved to the following
 
-```
+```xml
     <fills count="2">
         <fill>
             <patternFill patternType="none"/>
