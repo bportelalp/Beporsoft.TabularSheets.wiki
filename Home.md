@@ -1,4 +1,4 @@
-![Beporsoft.TabularSheets](https://github.com/bportelalp/Beporsoft.TabularSheets/blob/main/resources/icon/Beporsoft.TabularSheets.svg)
+
 
 `Beporsoft.TabularSheets` allows you to create spreadsheets from your dotnet object collections quickly. You can export any of your `IEnumerable<T>` collections by simply selecting the properties you want in each column using delegates.
 
@@ -18,3 +18,5 @@ Moreover, you can use `TabularBook` to incorporate several sheets in the same ex
 
 
 Use the sidebar to access to the contents about `Beporsoft.TabularSheets`
+
+![Beporsoft.TabularSheets](https://github.com/bportelalp/Beporsoft.TabularSheets/blob/main/resources/icon/Beporsoft.TabularSheets.svg)
